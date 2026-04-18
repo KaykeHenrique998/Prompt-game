@@ -1,4 +1,5 @@
 #dados
+#dado de 6 faces
 import random
 num = random.randint(1,6)
 
